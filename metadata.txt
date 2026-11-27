@@ -1,0 +1,6 @@
+[general]
+name=Delta XY
+description=Muestra ΔX, ΔY y ΔZ (destino − posición actual) en tiempo real durante la navegación y el replanteo.
+author=GeoTekna S.R.L.
+homepage=
+version=1.0
